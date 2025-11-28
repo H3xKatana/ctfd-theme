@@ -7,9 +7,8 @@
 	<link rel="shortcut icon" href="{{ Configs.ctf_small_icon }}" type="image/x-icon">
 	<link rel="stylesheet" href="{{ url_for('views.themes', path='css/fonts.css') }}">
 	<link rel="preconnect" href="https://fonts.gstatic.com">
-	<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="{{ url_for('views.themes', path='css/main.css') }}">
-	<link rel="stylesheet" href="{{ url_for('views.themes', path='css/core.css') }}">
+	<link rel="stylesheet" href="{{ url_for('views.themes', path='css/futura.main.css') }}">
+	<link rel="stylesheet" href="{{ url_for('views.themes', path='css/futura.core.css') }}">
 	{% block stylesheets %}
 	{% endblock %}
 
@@ -38,16 +37,15 @@
 
 	<footer class="footer">
 		<div class="container text-center">
-			<div><a href="https://github.com/hmrserver/CTFd-theme-pixo" class="text-secondary"><small class="text-muted">Theme designed by PRI4CE</small></a></div>
-			<a href="https://ctfd.io" class="text-secondary">
-				<small class="text-muted">Powered by CTFd</small>
-			</a>
+			<div><a href="https://github.com/H3xKatana" class="text-secondary"><small class="text-muted">Theme designed by 0xkatan</small></a></div>
+			
 		</div>
 	</footer>
 
 	<script defer src="{{ url_for('views.themes', path='js/vendor.bundle.js') }}"></script>
 	<script defer src="{{ url_for('views.themes', path='js/core.js') }}"></script>
 	<script defer src="{{ url_for('views.themes', path='js/helpers.js') }}"></script>
+	<script defer src="{{ url_for('views.themes', path='js/futura-effects.js') }}"></script>
 
 	{% block entrypoint %}
 	<script defer src="{{ url_for('views.themes', path='js/pages/main.js') }}"></script>
